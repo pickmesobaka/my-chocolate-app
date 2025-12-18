@@ -1,0 +1,27 @@
+{
+    "name": "tanya/chocolate-app",
+    "description": "Chocolate Factory Application",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "tanya",
+            "email": "tanya220407@mail.ru"
+        }
+    ],
+    "require": {
+        "php": "^8.0",
+        "tanya/chocolate-core": "dev-master"
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../my-chocolate-core"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "ChocolateApp\\": "src/"
+        }
+    }
+}
